@@ -1,7 +1,5 @@
 # Optimal Patrol Path Around Machines
 
-Compute the shortest possible closed patrol route that encloses all rectangular machines on a 2D floor plan.
-
 ## Problem Summary
 
 Given `N` axis-aligned rectangles, the task is to find the minimum-length closed boundary that contains all of them. The boundary cannot pass through any machine interior.
